@@ -4,6 +4,8 @@
 
 Discussions/info/chat: https://github.com/Monarch-Tractor-Orphans/home/discussions
 
+Troubleshooting: https://ingineerix.com/canspecter/trouble/
+
 Monarch Tractor was an American agricultural technology company founded in 2018 and headquartered in Livermore, California. It developed battery-electric tractors with "driver-optional" features for use in vineyards and other farms. The company raised more than $240 million in venture capital and was reportedly valued at $518 million in July 2024.  The automation features never delivered on what was promised, and the base EV tractor is largely "unfiinshed" and unreliable for just basic manual "tractoring".
 
 In November 2025, Monarch began laying off employees and announced a proposed shift from hardware manufacturing to software licensing.  In April 2026 construction giant Caterpillar acquired what was left of Monarch's assets.  Cat has not announced or offered any support to existing owners of tractors, nor has there been any public release of useful information that may assist owners.  There have been a lot of tractors in various degrees of operation (or not) sold at auctions and continue to be passed around the private markets.
